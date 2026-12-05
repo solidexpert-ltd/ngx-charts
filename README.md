@@ -1,5 +1,11 @@
 # @solidexpert/ngx-charts [![npm version](https://badge.fury.io/js/%40solidexpert%2Fngx-charts.svg)](https://www.npmjs.com/package/@solidexpert/ngx-charts) [![npm downloads](https://img.shields.io/npm/dm/%40solidexpert%2Fngx-charts.svg)](https://npmjs.org/@solidexpert/ngx-charts)
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-charts?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-charts) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-charts) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-charts](https://docs.solid.expert/library/ngx-charts) · **npm:** [`@solidexpert/ngx-charts`](https://www.npmjs.com/package/@solidexpert/ngx-charts) · **GitHub:** [solidexpert-ltd/ngx-charts](https://github.com/solidexpert-ltd/ngx-charts) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 Beautiful charts for Angular based on Chart.js
 
 ## Features

@@ -1,7 +1,7 @@
 {
   "version": "20.0.0",
   "name": "@solidexpert/ngx-charts",
-  "description": "Reactive, responsive, beautiful charts for Angular based on Chart.js",
+  "description": "Reactive, responsive charts for Angular 22 powered by Chart.js supporting line, bar, pie, doughnut, radar, and scatter charts.",
   "peerDependencies": {
     "@angular/cdk": ">=22.0.0",
     "@angular/common": ">=22.0.0",
@@ -59,7 +59,7 @@
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-charts/issues"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-charts#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-charts",
   "scripts": {
     "build:lib": "ng-packagr -p ng-package.json",
     "build": "ng build ngx-charts-demo",
